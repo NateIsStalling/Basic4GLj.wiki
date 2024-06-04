@@ -1902,3 +1902,5 @@ Language guide
 
 16-Feb-2008
 Tom Mulgrew
+
+Documentation modified for Markdown (.md) formatting by Nathaniel Nielsen
