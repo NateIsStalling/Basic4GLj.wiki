@@ -25,14 +25,15 @@ sprite = NewSprite (texture)
 SprSetVel (vec2 (2, 2))
 SprSetPos (100, 100)
 locate 13, 12: print "Bouncing ball"
+
 while true
-AnimateSprites ()
-if SprLeft () < 0 or SprRight () > SpriteAreaWidth () then
-SprSetXVel (-SprXVel ())
-endif
-if SprTop () < 0 or SprBottom () > SpriteAreaHeight () then
-SprSetYVel (-SprYVel ())
-endif
+  AnimateSprites ()
+  if SprLeft () < 0 or SprRight () > SpriteAreaWidth () then
+    SprSetXVel (-SprXVel ())
+  endif
+  if SprTop () < 0 or SprBottom () > SpriteAreaHeight () then
+    SprSetYVel (-SprYVel ())
+  endif
 wend
 ```
 
