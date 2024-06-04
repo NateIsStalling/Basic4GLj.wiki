@@ -133,9 +133,10 @@ dim sprite
 sprite = NewSprite(LoadTexStrip("data\explode.png"))
 SprSetPos (320, 240)
 SprSetAnimSpeed (1)
+
 while true
-WaitTimer (100)
-AnimateSprites ()
+  WaitTimer (100)
+  AnimateSprites ()
 wend
 ```
 
@@ -145,9 +146,10 @@ dim sprite
 sprite = NewSprite(LoadTexStrip("data\spacetiles.png", 32, 32))
 SprSetPos (320, 240)
 SprSetAnimSpeed (1)
+
 while true
-WaitTimer (100)
-AnimateSprites ()
+  WaitTimer (100)
+  AnimateSprites ()
 wend
 ```
 
@@ -169,10 +171,10 @@ explodeFrames = LoadTexStrip("data\explode.png")
 ' Create sprites
 dim sprites (10), i
 for i = 1 to 10
-sprites (i) = NewSprite (explodeFrames)
-SprSetPos (rnd () % int (SpriteAreaWidth ()), rnd () % int (SpriteAreaHeight ()))
-SprSetScale (5)
-SprSetAnimSpeed (rnd () % 10 * .1 + .5)
+  sprites (i) = NewSprite (explodeFrames)
+  SprSetPos (rnd () % int (SpriteAreaWidth ()), rnd () % int (SpriteAreaHeight ()))
+  SprSetScale (5)
+  SprSetAnimSpeed (rnd () % 10 * .1 + .5)
 next
 
 ' Main loop
@@ -334,8 +336,8 @@ locate 22, 1: print "No linear filter"
 
 ' Spin textures to show difference
 while true
-AnimateSprites()
-WaitTimer(50)
+  AnimateSprites()
+  WaitTimer(50)
 wend
 ```
 
