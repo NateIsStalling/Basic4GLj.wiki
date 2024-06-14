@@ -1,20 +1,21 @@
-Basic4GL was originally developed for Windows with OpenGL 1.2, which is considered a legacy version of OpenGL and may not be fully supported by modern systems.
+
+Basic4GL was originally developed for Windows with OpenGL 1.1, which is considered a legacy version of OpenGL and may not be fully supported by modern systems.
 
 This Java port of Basic4GL attempts to support all functions provided by the original Windows version, but some functions have not been ported yet and some may not be possible with Basic4GLj's current OpenGL implementation
 
-Additionally, recent work on Basic4GLj (as of 2022!) has been done on a Mac with Intel - I can't guarantee everything works as expected on Windows, and support for Apple Silicon based Macs is not currently planned but pull requests are always welcome.
+Additionally, recent work on Basic4GLj (as of 2022!) has been done on a Mac with Intel - I can't guarantee everything works as expected on Windows, and support for Apple Silicon based Macs is experimental.
 
 Please report any compatibility or stability issues to the Issues page of this project.
 
-## Sample Program Compatibility
+### Sample Program Compatibility
 
 Sample programs located in the `/samples` folder are copied from the Windows version of Basic4GL and are not guaranteed to work due to the in-progress nature of Basic4GLj and some Basic4GL features being otherwise unsupported.
 
-Network and Sound functions are currently unsupported and some file formats like `.PCX` textures are not currently supported.
+Network functions are currently unsupported are not currently supported.
 
 Some sample programs may require `glTexEnvi(GL_TEXTURE_ENV, GL_TEXTURE_ENV_MODE, GL_BLEND)` to be added their original source inorder to display output; this is considered a bug since it inverts texture colors and will hopefully become unecessary in future versions of the Basic4GLj IDE - the applications will function normally with or without the added `glTexEnvi` in earlier versions of the Windows Basic4GL.
 
-## Keyboard Input Compatibility
+### Keyboard Input Compatibility
 
 The following virtualkey constants available in the Windows version of Basic4GL are not currently supported:
 
@@ -29,7 +30,7 @@ see: http://www.glfw.org/docs/latest/group__keys.html_
 `VK_RETURN` has not been mapped to a GLFW constant because GLFW has separate constants for the enter key and the keypad/numpad enter key, where `VK_RETURN` would recognize either.
 `GLFW_KEY_ENTER` and `GLFW_KEY_KP_ENTER` are available for usage in place of `VK_RETURN`.
 
-## OpenGL GLU Compatibility
+### OpenGL GLU Compatibility
 
 OpenGL GLU constants are unavailable, they are unsupported by the current version of LWJGL that is used by Basic4GLj. GLU functions available in previous versions of Basic4GL are available with modifications.
 - `gluOrtho2D` is mapped to `glOrtho`
