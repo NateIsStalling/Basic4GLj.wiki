@@ -309,7 +309,7 @@ This has advantages if you are animating a large amount of text:
 - The screen is only updated once all text has been drawn.
 - Reduces screen resync delay.
 - Depending on your video card and OpenGL settings, your OpenGL system may wait for vertical synchronization before every screen update.
-- This can lead to unnecessarily slow animations in TEXT_SIMPLE mode, as Basic4GL must stop and wait for vertical resync after every `Print` statement. However, you must remember to call `DrawText()` or the user won't see any changes.
+- This can lead to unnecessarily slow animations in `TEXT_SIMPLE` mode, as Basic4GL must stop and wait for vertical resync after every `Print` statement. However, you must remember to call `DrawText()` or the user won't see any changes.
 
 Example:
 ```
