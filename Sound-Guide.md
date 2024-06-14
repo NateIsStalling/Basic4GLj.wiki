@@ -224,4 +224,4 @@ _Programmer's guide_
 26-Jul-2008
 Tom Mulgrew
 
-Documentation modified for Basic4GLj-specific notes and Markdown formatting by Nathaniel Nielsen
+Documentation modified for Sound System notes and Markdown formatting by Nathaniel Nielsen
