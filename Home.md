@@ -5,6 +5,7 @@ Welcome to the Basic4GLj wiki!
 
 ## Programmer's Guide:
 * [Text Output Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Text-Output-Guide)
+* [Standard Function Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Standard-Function-Guide)
 * [Keyboard, Mouse, and Joystick Input Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Keyboard,-Mouse,-and-Joystick-Input-Guide)
 * [File IO Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/File-IO-Guide)
 * [Sound Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Sound-Guide)
