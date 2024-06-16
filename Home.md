@@ -1,7 +1,9 @@
 Welcome to the Basic4GLj wiki!
 
 ## Getting Started:
+* [Get the Latest Release](https://github.com/NateIsStalling/Basic4GLj/releases)
 * [Language Syntax Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Language-Syntax-Guide)
+* [Sample Programs](https://github.com/NateIsStalling/Basic4GLj/tree/main/app/src/main/dist/samples/Programs)
 
 ## Programmer's Guide:
 * [Text Output Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Text-Output-Guide)
