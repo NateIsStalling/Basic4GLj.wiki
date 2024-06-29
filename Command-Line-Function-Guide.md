@@ -19,7 +19,7 @@ Then we have passed it 6 parameters:
 We can access these parameters with the `ArgCount` and `Arg` functions.
 
 
-> [!WARNING]
+> [!IMPORTANT]
 > 
 > `-XstartOnFirstThread` is required by LWJGL for the program window to display on Mac OS 
 > when running standalone apps from the command prompt.
