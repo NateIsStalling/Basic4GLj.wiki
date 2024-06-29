@@ -14,6 +14,8 @@ Welcome to the Basic4GLj wiki!
 * [Sprite Library Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Sprite-Library-Guide)
 * [OpenGL Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/OpenGL-Guide)
 * [Trigonometry Function Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Trigonometry-Function-Guide)
+* [Command Line Function Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Command-Line-Function-Guide)
+
 
 ## Miscellaneous
 * [Compatibility Notes](https://github.com/NateIsStalling/Basic4GLj/wiki/Compatibility-Notes)
