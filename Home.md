@@ -17,6 +17,6 @@ Welcome to the Basic4GLj wiki!
 * [Command Line Function Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Command-Line-Function-Guide)
 
 
-## Miscellaneous
+## Miscellaneous:
 * [Compatibility Notes](https://github.com/NateIsStalling/Basic4GLj/wiki/Compatibility-Notes)
 * [OpCode Reference](https://github.com/NateIsStalling/Basic4GLj/wiki/OpCode-Reference)
