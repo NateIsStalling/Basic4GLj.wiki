@@ -16,6 +16,7 @@ Welcome to the Basic4GLj wiki!
 * [Trigonometry Function Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Trigonometry-Function-Guide)
 * [Command Line Function Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Command-Line-Function-Guide)
 * [Runtime Compilation Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Runtime-Compilation-Guide)
+* [Network Engine Guide](https://github.com/NateIsStalling/Basic4GLj/wiki/Network-Engine-Guide)
 
 
 ## Miscellaneous:
