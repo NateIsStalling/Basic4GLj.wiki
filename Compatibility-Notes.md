@@ -36,3 +36,8 @@ OpenGL GLU constants are unavailable, they are unsupported by the current versio
 - `gluOrtho2D` is mapped to `glOrtho`
 - `gluPerspective` uses `glFrustrum` implementation
 - `gluLookAt` will currently throw an `UnsupportedOperationException` if called
+
+
+### Misc.
+
+- `glColor3ub` and `glColor4ub` are mapped to `glColor3ubv` and `glColor4ubv` to resolve crash on macOS
