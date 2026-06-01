@@ -37,9 +37,11 @@ We can access these parameters with the `ArgCount` and `Arg` functions.
 
 ## Setting command line arguments within Basic4GL
 
-> [!WARNING]
+> [!IMPORTANT]
 > 
-> The current pre-release version of Basic4GLj does not support setting command line arguments from the IDE. 
+> Setting command line arguments within Basic4GLj is upcoming functionality for v0.7.0 and is not available in older versions
+
+To set command line arguments for a program run inside Basic4GLj, open **Application** > **Project Settings**, select the **Program Arguments** tab, and enter one argument per line.
 
 ## Some examples
 
