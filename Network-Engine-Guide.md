@@ -500,6 +500,6 @@ SetConnectionSmoothingPercentage(percentage)
 
 This setting only affects packets that have been sent with the "smoothing" parameter set to true.
 
-The "smoothing" timing algorithm attempts to add artificial lag such that this percentage of packets arrive on time. The defaut is 80 (percent).
+The "smoothing" timing algorithm attempts to add artificial lag such that this percentage of packets arrive on time. The default is 80 (percent).
 
 Setting this number lower will decrease artificial lag but decreases "smoothness", whereas setting it higher will increase artificial lag and increase "smoothness".
